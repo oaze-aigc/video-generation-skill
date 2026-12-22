@@ -1,0 +1,5 @@
+name: "video_generation"
+title: "Video Generation"
+description: "触发词「帮我生成视频」。AI 视频生成标准工作流：六段式提示词（规格/角色/场景/节拍/镜头/声音+参考图范围+限制清单）、超长视频按节拍分段生成与快照衔接、ffmpeg 拼接、抽帧验收后交付。Generate AI videos end to end in Muse with structured prompts, segmented generation, stitching and frame verification."
+category: "Media and creativity"
+include_in_prompt: true
