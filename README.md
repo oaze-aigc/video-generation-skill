@@ -95,3 +95,7 @@ assets/banner.png           # 横幅图
 小羊（[@oaze-aigc](https://github.com/oaze-aigc)）· 武汉 AIGC 创作者 · 慢慢做，认真做 🐑
 
 MIT License，欢迎 Star / Fork / 提 Issue。
+
+## 相关 Skill
+
+> ⭐ 旗舰 Skill：[微信公众号全链路托管](https://github.com/oaze-aigc/wechat-official-account-ops-skill)（67 Star）——选题、写稿、配图、排版、定时草稿，发表前管理员扫码确认。
